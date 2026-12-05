@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Your Spotify, in numbers.</strong></p>
 
+<p align="center"><a href="https://beat-hub-two.vercel.app">Live demo</a> · only the users added to the Spotify app can log in (see below)</p>
+
 BeatHub connects to your Spotify account and turns your listening history into statistics: your top songs and artists in different periods, how your taste changes over time, your whole library, the decades you really listen to and the hours you listen the most. You can also explore any song, album or artist and play it right there.
 
 > **Why clone it instead of using the public site?**
